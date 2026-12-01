@@ -1,7 +1,8 @@
 # Sunny Plot — a pocket garden
 
-[![rank](https://make.fun/bounty/best-gardening-game-20261201-2200/rank?repo=gardening-game-20261201)](https://make.fun/bounty/best-gardening-game-20261201-2200)
-[![reward](https://make.fun/bounty/best-gardening-game-20261201-2200/reward?repo=gardening-game-20261201)](https://make.fun/bounty/best-gardening-game-20261201-2200)
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/prabowo888888-cmyk/gardening-game-20261201/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/prabowo888888-cmyk/gardening-game-20261201/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
 
 Sunny Plot is a small gardening game that fits on one screen and plays in a desktop
 browser with nothing to install. You look after twelve garden beds through the four
